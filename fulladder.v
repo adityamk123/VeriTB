@@ -4,7 +4,8 @@ module full_adder (
     input wire B,       // Second input bit
     input wire Cin,     // Carry input
     output wire Sum,    // Sum output
-    output wire Cout    // Carry output
+    output wire Cout   
+    // Carry output
 );
 
     // Logic for Sum and Carry Output
